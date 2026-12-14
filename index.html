@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="BagePOS adalah aplikasi kasir Android untuk usaha kecil. Catat penjualan, stok, dan pesanan tanpa internet.">
+<title>BagePOS, aplikasi kasir di HP</title>
+<link rel="icon" href="favicon.svg">
+<style>
+:root { --page: #F4F6FA; --card: #FFFFFF; --ink: #16211F; --soft: #52605D; --line: #DDE4E3; --teal: #0E7971; --bezel: #16211F; }
+@media (prefers-color-scheme: dark) { :root { --page: #0F1716; --card: #17211F; --ink: #E8EFED; --soft: #A6B5B1; --line: #2B3936; --teal: #5CC9BE; --bezel: #33433F; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-top: 20px; padding-bottom: 20px; }
+.logo { display: block; height: 34px; }
+h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 16px; text-wrap: balance; }
+h2 { font-size: clamp(25px, 3.6vw, 32px); line-height: 1.25; letter-spacing: -0.01em; margin: 0 0 12px; text-wrap: balance; }
+p { margin: 0 0 14px; max-width: 60ch; }
+.lead { font-size: 19px; color: var(--soft); }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 64px; align-items: center; padding: 44px 0; }
+.row.flip > :first-child { order: 2; }
+.shot { justify-self: center; width: 100%; max-width: 300px; }
+.shot img { display: block; width: 100%; height: auto; }
+.phone { border: 8px solid var(--bezel); border-radius: 32px; overflow: hidden; }
+.paper { max-width: 340px; }
+.paper img { border-radius: 12px; }
+.note { color: var(--soft); font-size: 15px; }
+ul { margin: 0 0 14px; padding-left: 20px; }
+li { margin-bottom: 8px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 32px; margin: 32px 0; }
+.card p:last-child { margin-bottom: 0; }
+a { color: var(--teal); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 2px; }
+footer { border-top: 1px solid var(--line); margin-top: 48px; color: var(--soft); font-size: 15px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 28px; padding-top: 24px; padding-bottom: 32px; }
+@media (max-width: 720px) {
+  .row { grid-template-columns: 1fr; gap: 28px; padding: 32px 0; }
+  .row.flip > :first-child { order: 0; }
+  .shot { max-width: 270px; }
+  .card { padding: 24px 20px; }
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<picture><source srcset="logo-dark.svg" media="(prefers-color-scheme: dark)"><img class="logo" src="logo.svg" alt="BagePOS"></picture>
+<a href="/bagepos-privacy/">Kebijakan Privasi</a>
+</div></header>
+<main class="wrap">
+<section class="row">
+<div>
+<h1>Kasir di HP untuk usaha Anda</h1>
+<p class="lead">BagePOS mencatat penjualan, stok, dan pesanan di HP Android. Tetap bisa jualan tanpa internet dan tanpa akun.</p>
+<p class="note">Sedang disiapkan untuk Google Play.</p>
+</div>
+<div class="shot phone"><img src="beranda.jpg" width="640" height="1174" alt="Beranda BagePOS berisi penjualan hari ini, pesanan berjalan, dan menu"></div>
+</section>
+
+<section class="row flip">
+<div>
+<h2>Pilih produk, langsung jualan</h2>
+<p>Pakai foto supaya produk cepat ketemu. Terima pembayaran tunai dan kembaliannya dihitung otomatis.</p>
+<p>Pembayaran QRIS, transfer, dan kartu dicatat oleh kasir. BagePOS tidak memproses uangnya, jadi pastikan dananya sudah masuk.</p>
+</div>
+<div class="shot phone"><img src="kasir.jpg" width="640" height="1174" loading="lazy" alt="Halaman kasir dengan foto produk dan harga"></div>
+</section>
+
+<section class="row">
+<div>
+<h2>Struk siap dibagikan</h2>
+<p>Kirim struk atau nota pesanan sebagai gambar lewat aplikasi pilihan Anda. Nama dan alamat toko ikut tampil.</p>
+</div>
+<div class="shot paper"><img src="struk.jpg" width="640" height="726" loading="lazy" alt="Contoh struk dengan rincian barang, total, dan kembalian"></div>
+</section>
+
+<section class="row flip">
+<div>
+<h2>Tahu hasil jualan tiap hari</h2>
+<p>Lihat penjualan, produk terlaris, dan pengeluaran untuk hari ini, 7 hari, 30 hari, atau tanggal yang Anda pilih. Simpan laporannya ke PDF.</p>
+</div>
+<div class="shot phone"><img src="laporan.jpg" width="640" height="1174" loading="lazy" alt="Laporan penjualan 7 hari dengan grafik dan produk terlaris"></div>
+</section>
+
+<section class="card">
+<h2>Sesuai jenis usaha Anda</h2>
+<p>Nyalakan fitur yang diperlukan saja.</p>
+<ul>
+<li><strong>Toko:</strong> stok barang, varian, dan stok opname</li>
+<li><strong>Makanan dan minuman:</strong> meja, tambahan menu, pisah tagihan, dan daftar pesanan dapur</li>
+<li><strong>Laundry:</strong> order kiloan, tenggat, dan status cucian</li>
+<li><strong>Salon:</strong> layanan, petugas, dan janji temu</li>
+<li><strong>Bengkel:</strong> perintah kerja, jasa, suku cadang, dan data kendaraan</li>
+</ul>
+</section>
+
+<section class="card" id="google-drive">
+<h2>Cadangan ke Google Drive Anda sendiri</h2>
+<p>Data toko disimpan di HP Anda. Kalau mau, Anda bisa menghubungkan akun Google untuk menyimpan cadangannya di Google Drive. Fitur ini pilihan, dan BagePOS tetap jalan tanpanya.</p>
+<ul>
+<li>Izin yang diminta hanya untuk ruang khusus BagePOS di Drive Anda. BagePOS tidak bisa membuka file Drive Anda yang lain.</li>
+<li>Izin itu dipakai untuk membuat, menampilkan, memulihkan, dan menghapus cadangan toko Anda.</li>
+<li>Cadangan tidak dikirim ke pengembang. Aksesnya bisa dicabut kapan saja dari aplikasi.</li>
+</ul>
+<p>Baca <a href="/bagepos-privacy/">Kebijakan Privasi BagePOS</a> untuk penjelasan lengkap.</p>
+</section>
+</main>
+<footer><div class="wrap"><span>BagePOS dibuat oleh BageDev</span><a href="mailto:bagedeveloper@gmail.com">bagedeveloper@gmail.com</a><a href="/bagepos-privacy/">Kebijakan Privasi</a></div></footer>
+</body>
+</html>
